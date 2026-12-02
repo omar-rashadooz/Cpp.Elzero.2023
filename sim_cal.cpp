@@ -7,7 +7,7 @@ int main()
     cout << "=== A Simple calculator ===\n";
     cout << "===========================\n";
 
-    float num1 , num2 ;
+    float num1, num2;
     cout << "Enter the frist number  : ";
     cin >> num1;
     cout << "Enter the second number : ";
@@ -19,17 +19,17 @@ int main()
     cin >> operation;
     cout << "===========================\n";
 
-    if ( operation == "+")
+    if (operation == "+")
         cout << "Result is : " << num1 + num2 << endl;
-    else if ( operation == "-")
+    else if (operation == "-")
         cout << "Result is : " << num1 - num2 << endl;
-    else if ( operation == "*")
+    else if (operation == "*")
         cout << "Result is : " << num1 * num2 << endl;
-    else if ( operation == "/")
+    else if (operation == "/")
         cout << "Result is : " << num1 / num2 << endl;
     else
         cout << ">>>>> Unknown process <<<<<" << endl;
     cout << "===========================\n";
-    
+
     return 0;
 }
